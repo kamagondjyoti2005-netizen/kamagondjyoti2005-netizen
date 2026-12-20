@@ -71,11 +71,11 @@
 <h2 align="center">🛠️ My Tech Stack</h2>
 
 <p align="center">
-  <b>Languages</b>
+  <b>Programming Languages</b>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=Data Analytics,python,SQL,js,html,css" alt="Programming Languages">
+ Data Analytics,python,SQL,js,html,css
 </p>
 
 <p align="center">
@@ -99,19 +99,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=Data Science" alt="Currently Exploring">
-</p>
-
----
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&include_all_commits=true" alt="GitHub Stats">
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages">
+  Data Science" alt
 </p>
 
 ---
@@ -123,73 +111,6 @@
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=radical&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub Streak">
 </p>
-
----
-
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <a href="https://github.com/[kamagondjyoti2005-nitizen]">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20Contribution%20Graph" alt="GitHub Activity Graph">
-  </a>
-</p>
-
----
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
-
-<h2 align="center">🐍 My Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation">
-</p>
-
-<!--
-  GITHUB ACTION SETUP:
-
-  Create this file:
-  .github/workflows/snake.yml
-
-  Add the following workflow:
-
-  name: Generate Contribution Snake
-
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-    push:
-      branches:
-        - main
-
-  jobs:
-    generate:
-      permissions:
-        contents: write
-      runs-on: ubuntu-latest
-
-      steps:
-        - name: Generate Snake
-          uses: Platane/snk@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-
-        - name: Push Snake Animation
-          uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  IMPORTANT:
-  Enable GitHub Actions in repository settings.
-  Run the workflow once to generate the snake.
--->
 
 ---
 
@@ -228,7 +149,7 @@
 - JavaScript
 - VS Code]
 
-<a href="https://github.com/[kamagondjyoti2005-netizen]/[kamagondjyoti2005-netizen]">
+<a href="https://github.com/[[kamagondjyoti2005-netizen](https://github.com/kamagondjyoti2005-netizen/prortfolio_websit)]/[(https://github.com/kamagondjyoti2005-netizen/prortfolio_websit)]">
   <img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
