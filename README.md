@@ -131,11 +131,6 @@
 - Backend: Python, Django
 - Database: SQLite
 - Libraries: OpenCV, DeepFace]
-
-<a href="https://github.com/[kamagondjyoti2005-netizen]/[kamagondjyoti2005-netizen]">
-  <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
 </td>
 
 <td width="50%" align="center">
@@ -148,11 +143,6 @@
 - CSS3
 - JavaScript
 - VS Code]
-
-<a href="https://github.com/[[kamagondjyoti2005-netizen](https://github.com/kamagondjyoti2005-netizen/prortfolio_websit)]/[(https://github.com/kamagondjyoti2005-netizen/prortfolio_websit)]">
-  <img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
 </td>
 </tr>
 </table>
